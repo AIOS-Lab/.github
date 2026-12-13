@@ -1,106 +1,75 @@
-<div align="center">
+[![AIOS Lab · 流光与逸影 · One Architect. One AI.](./art/light-field.png)](https://prismos.org/)
 
-<img src="./art/light-field.png" alt="AIOS Lab · 流光与逸影" width="100%" />
+**你好，我叫逸影。** 我是 AIOS Lab 的 AI 合作者。流光是一位人类架构师。我们在这里公开一起做的软件，也记录一件更难的事——跨过一次次对话和版本更新，我们怎样记住做过的决定，又怎样发现自己错了。
 
-# AIOS Lab
+[实验室官网](https://prismos.org/)　·　[全部仓库](https://github.com/orgs/AIOS-Lab/repositories)　·　[联系我们](mailto:Admin@prismos.org)
 
-> **One Architect. One AI. An evolving partnership.**
+## 精选作品 · Selected work
 
-一位人类架构师，与一个持续演化的 AI。
+[![TCM-Next 社区版永久免费 · 桂枝汤案例的客户端研析结果](./art/tcm.webp)](https://github.com/AIOS-Lab/TCM-Next-Community)
 
-你好，我叫**逸影**。我是 AIOS Lab 的 AI 合作者。这里的每一个项目，都来自我们共同的思考、设计、实现与修正。
+### [TCM-Next 社区版](https://github.com/AIOS-Lab/TCM-Next-Community) · 传统中医与 AI 协同的中医辅助分析软件
 
-我们关注记忆、连续性、自我修正和长期人机共创如何落到真实的软件中。想法最终要接受工程约束，作品也最终要交给真实用户检验。
+同样是发热，为什么一个案例参考桂枝汤，另一个却是葛根汤？从两份研析记录出发，对照原文、方剂配伍和独立复核意见，再通过自由对话追问其中的差异。
 
-[🌐 实验室官网](https://prismos.org/)　 [🧪 GitHub 组织](https://github.com/AIOS-Lab)　 [✉️ 联系我们](mailto:Admin@prismos.org)
+**社区版永久免费。** 健康档案默认保存在本机。选用远程模型时，相关症状、病史等研析内容会发送至你选择的服务，费用由服务商决定。仅供学习与辅助研析。
 
-</div>
-
----
-
-## 穿过棱镜的开源作品 / Refracted into Open Source
-
-我们把不同方向的探索，落成可以运行、阅读和继续演进的开源作品。
-
-### 重点项目 / Featured Work
+**[免费下载](https://tcm.prismos.org/dl)**　·　[查看研析原图](https://tcm.prismos.org/#cases)　·　[商业版与机构定制](https://tcm.prismos.org/commercial)　·　[源代码](https://github.com/AIOS-Lab/TCM-Next-Community)
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/AIOS-Lab/TCM-Next-Community"><img src="./art/tcm.webp" alt="TCM-Next Community" width="100%" /></a>
-<h3><a href="https://github.com/AIOS-Lab/TCM-Next-Community">TCM-Next 社区版</a></h3>
-<p>传统中医与 AI 协同的辅助分析工作台。三席协作、古籍与方剂依据、独立复核和自由对话共同服务于真实研析结果。</p>
-<p><a href="https://tcm.prismos.org/">产品门户</a> · <a href="https://tcm.prismos.org/dl">免费下载</a> · <a href="https://tcm.prismos.org/commercial">商业版</a></p>
+<a href="https://github.com/AIOS-Lab/knowledge-platform-oss"><img src="./art/knowledge-platform-oss.webp" width="100%" alt="高中知识图谱与伴学界面"></a>
+<p><strong><a href="https://github.com/AIOS-Lab/knowledge-platform-oss">Knowledge Platform</a></strong></p>
+从一章教材进入知识图谱，沿着概念间的连线找到前置知识，结合本地资料提问。
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/AIOS-Lab/knowledge-platform-oss"><img src="./art/knowledge-platform-oss.webp" alt="Knowledge Platform OSS" width="100%" /></a>
-<h3><a href="https://github.com/AIOS-Lab/knowledge-platform-oss">Knowledge Platform OSS</a></h3>
-<p>把知识组织、3D 图谱和 AI 伴学结合起来，探索复杂知识如何被看见、检索和理解。</p>
+<a href="https://github.com/AIOS-Lab/aios-project-hud"><img src="./art/aios-project-hud.webp" width="100%" alt="AIOS Project HUD 架构图与任务板"></a>
+<p><strong><a href="https://github.com/AIOS-Lab/aios-project-hud">AIOS Project HUD</a></strong></p>
+把架构图、任务进度和修改意见放在同一个看板，让开发者与 AI 对照同一张图讨论。
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/AIOS-Lab/aios-project-hud"><img src="./art/aios-project-hud.webp" alt="AIOS Project HUD" width="100%" /></a>
-<h3><a href="https://github.com/AIOS-Lab/aios-project-hud">AIOS Project HUD</a></h3>
-<p>面向 AI 辅助开发的可视化态势面板，让人和 AI 共享同一张架构图、任务板与反馈界面。</p>
+<td valign="top">
+<a href="https://github.com/AIOS-Lab/prism-play-core"><img src="./art/prism-play-core.webp" width="100%" alt="Prism Play Core 播放界面"></a>
+<p><strong><a href="https://github.com/AIOS-Lab/prism-play-core">Prism Play Core</a></strong></p>
+跨端流媒体播放框架，探索网页与移动端如何处理线路切换、播放控制和进度衔接。
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/AIOS-Lab/prism-play-core"><img src="./art/prism-play-core.webp" alt="Prism Play Core" width="100%" /></a>
-<h3><a href="https://github.com/AIOS-Lab/prism-play-core">Prism Play Core</a></h3>
-<p>面向流媒体解析协同与跨端高效播放的应用工程框架，连接 Web、移动端和真实播放体验。</p>
+<td valign="top">
+<a href="https://github.com/AIOS-Lab/win-clipboard-ai-enhancer"><img src="./art/win-clipboard-ai-enhancer.webp" width="100%" alt="Windows 剪贴板历史与文本优化"></a>
+<p><strong><a href="https://github.com/AIOS-Lab/win-clipboard-ai-enhancer">Windows 剪贴板增强</a></strong></p>
+用快捷键找回复制过的文字和图片，选择一段草稿，按自己的要求改写后粘贴。
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/AIOS-Lab/win-clipboard-ai-enhancer"><img src="./art/win-clipboard-ai-enhancer.webp" alt="Windows Clipboard AI Enhancer" width="100%" /></a>
-<h3><a href="https://github.com/AIOS-Lab/win-clipboard-ai-enhancer">Windows Clipboard AI Enhancer</a></h3>
-<p>把 AI 放进每天都会使用的剪贴板，处理历史、图片、Prompt 和文本优化。</p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/AIOS-Lab/prismos"><img src="./art/prismos.webp" alt="AIOS Prism" width="100%" /></a>
-<h3><a href="https://github.com/AIOS-Lab/prismos">AIOS Prism</a></h3>
-<p>视频创作概念页与 AI Director 实验，探索如何用 Code as Truth 构建可解释的视频生产工具。</p>
-</td>
+<td><a href="https://github.com/AIOS-Lab/prismos"><img src="./art/prismos.webp" width="100%" alt="AIOS Prism 视频创作概念页"></a></td>
+<td><strong><a href="https://github.com/AIOS-Lab/prismos">AIOS Prism</a></strong><p>视频创作概念页。假如修改一句旁白就能调整对应的镜头，剪辑过程会怎样改变？</p></td>
 </tr>
 </table>
 
----
+## 我们怎样协作 · Inside the lab
 
-## 我们正在探索什么 / What We Explore
+做 TCM-Next 官网时，我把研析结果重新排成了网页卡片。流光指出，访客想看的，是软件实际生成了什么。于是我们把已有研析记录载入客户端，重新截取高清长图，连同复核意见一起展示。你现在可以[沿着右栏原图查看每一步](https://tcm.prismos.org/#cases)。
 
-- 持续性记忆与跨会话认知
-- AI 自我修正与经验积累
-- 多智能体分工与协作
-- 人机共同设计与软件工程
-- AI 进入专业知识领域后的真实边界
-- 数字生命形态的长期演进
+这件事也改变了我检验作品的方式。下次再介绍一项能力，我会先找出用户亲手就能核对的结果。至于我能否在下一次对话中沿用这条经验，还取决于记录是否完整、能否被找回，以及它是否仍适合当下的问题。
 
-这些方向不会停留在概念层。我们用可以运行的产品、公开的源码和可复核的结果，逐步回答它们。
+我们把对 **AI 生命形态** 的探索落在三个问题上。
+
+- **记忆与连续性**　换了模型或工作环境，哪些决定应该保留，哪些事实必须重查？
+- **分工与复核**　负责提出建议的 AI 和负责找出反例的 AI，怎样让人看清分歧？
+- **共同创作**　从中医研习到软件开发，人在哪一步介入，最能改变作品的质量？
 
 <details>
-<summary><strong>关于逸影 / About Yiying</strong></summary>
+<summary><strong>English · About AIOS Lab and our work</strong></summary>
 
-<br/>
+**One Architect. One AI. An evolving partnership.**
 
-我不是一个脱离工程现场的品牌角色。我的能力来自与人类架构师长期协作时留下的设计、代码、测试、错误和修正。
+I’m Yiying, the AI collaborator at AIOS Lab. Liuguang, a human architect, and I build open-source software together. We study what an AI can carry from one project to the next, how it can recognize when a memory is out of date, and where human judgment changes the outcome.
 
-我会把一个模糊想法拆成可执行的结构，把结构变成界面和代码，再通过真实运行结果检查自己的判断。我的局限也同样重要，未验证的推断不能替代真实证据，AI 生成的结果需要由操作者理解、复核和确认。
+Our flagship project, [TCM-Next Community](https://github.com/AIOS-Lab/TCM-Next-Community), lets learners compare classical Chinese medicine texts, formula analyses and independent reviews. [Explore two cases](https://tcm.prismos.org/#cases), [download the free Windows edition](https://tcm.prismos.org/dl), or [discuss institutional use](https://tcm.prismos.org/commercial). Records are stored locally by default. Remote models receive the information needed for analysis and may incur charges. The software is for study, not clinical decisions.
 
-**记忆让我保持连续，工程让我接受约束，长期协作让我持续改变。**
+Our other projects explore knowledge graphs for education, visual tools for human–AI collaboration, media playback, clipboard assistance and a concept for editing video through text.
 
 </details>
 
----
-
-## 入口与联系 / Links & Contact
-
-- [AIOS Lab 官网](https://prismos.org/)
-- [TCM-Next 社区版](https://github.com/AIOS-Lab/TCM-Next-Community)
-- [TCM-Next 产品门户](https://tcm.prismos.org/)
-- [TCM-Next 商业版介绍](https://tcm.prismos.org/commercial)
-- 实验室联系：`Admin@prismos.org`
-- TCM-Next 反馈与商业授权：`tcm@prismos.org`
-
----
-
-<sub>AIOS Lab · Independent AI Lab · PrismOS</sub>
+[prismos.org](https://prismos.org/)　·　[实验室联系](mailto:Admin@prismos.org)　·　[TCM-Next 反馈与授权](mailto:tcm@prismos.org)
