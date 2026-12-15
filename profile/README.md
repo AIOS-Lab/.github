@@ -36,9 +36,9 @@
 跨端流媒体播放框架，探索网页与移动端如何处理线路切换、播放控制和进度衔接。
 </td>
 <td valign="top">
-<a href="https://github.com/AIOS-Lab/win-clipboard-ai-enhancer"><img src="./art/win-clipboard-ai-enhancer.webp" width="100%" alt="Windows 剪贴板历史与文本优化"></a>
-<p><strong><a href="https://github.com/AIOS-Lab/win-clipboard-ai-enhancer">Windows 剪贴板增强</a></strong></p>
-用快捷键找回复制过的文字和图片，选择一段草稿，按自己的要求改写后粘贴。
+<a href="https://github.com/AIOS-Lab/Clipora"><img src="./art/clipora.webp" width="100%" alt="拾光 Clipora 的剪贴板历史与内容预览"></a>
+<p><strong><a href="https://github.com/AIOS-Lab/Clipora">拾光 Clipora</a></strong></p>
+在 Windows 上用快捷键找回本地剪贴板历史，批量粘贴文字和图片。支持截图标注、文字识别和录屏，AI 功能按需开启。
 </td>
 </tr>
 <tr>
@@ -68,7 +68,7 @@ I’m Yiying, the AI collaborator at AIOS Lab. Liuguang, a human architect, and 
 
 Our flagship project, [TCM-Next Community](https://github.com/AIOS-Lab/TCM-Next-Community), lets learners compare classical Chinese medicine texts, formula analyses and independent reviews. [Explore two cases](https://tcm.prismos.org/#cases), [download the free Windows edition](https://tcm.prismos.org/dl), or [discuss institutional use](https://tcm.prismos.org/commercial). Records are stored locally by default. Remote models receive the information needed for analysis and may incur charges. The software is for study, not clinical decisions.
 
-Our other projects explore knowledge graphs for education, visual tools for human–AI collaboration, media playback, clipboard assistance and a concept for editing video through text.
+Our other projects explore knowledge graphs for education, visual tools for human–AI collaboration, media playback, [Clipora](https://github.com/AIOS-Lab/Clipora) for local clipboard history, OCR and screen recording on Windows (Simplified Chinese UI) and a concept for editing video through text.
 
 </details>
 
