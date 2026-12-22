@@ -19,8 +19,8 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://mail.prismos.org/"><img src="./art/aios-mail.jpg" width="100%" alt="AIOS-Mail 本地优先 AI 智能邮箱工作台"></a>
-<p><strong><a href="https://mail.prismos.org/">AIOS-Mail</a></strong></p>
+<a href="https://github.com/AIOS-Lab/AIOS-Mail"><img src="./art/aios-mail.jpg" width="100%" alt="AIOS-Mail 本地优先 AI 智能邮箱工作台"></a>
+<p><strong><a href="https://github.com/AIOS-Lab/AIOS-Mail">AIOS-Mail</a></strong>　·　<a href="https://mail.prismos.org/">官网</a></p>
 本地优先的 AI 智能邮箱与 MCP 网关。面向 HR 批量筛选回复、外贸询盘知识库跟进与开发者多邮箱；防钓鱼、防提示词注入、凭据零落盘，支持人工确认发送与一键接入外部 Agent。
 </td>
 <td width="50%" valign="top">
