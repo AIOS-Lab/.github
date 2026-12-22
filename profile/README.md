@@ -19,31 +19,39 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://mail.prismos.org/"><img src="./art/aios-mail.jpg" width="100%" alt="AIOS-Mail 本地优先 AI 智能邮箱工作台"></a>
+<p><strong><a href="https://mail.prismos.org/">AIOS-Mail</a></strong></p>
+本地优先的 AI 智能邮箱与 MCP 网关。面向 HR 批量筛选回复、外贸询盘知识库跟进与开发者多邮箱；防钓鱼、防提示词注入、凭据零落盘，支持人工确认发送与一键接入外部 Agent。
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/AIOS-Lab/knowledge-platform-oss"><img src="./art/knowledge-platform-oss.webp" width="100%" alt="高中知识图谱与伴学界面"></a>
 <p><strong><a href="https://github.com/AIOS-Lab/knowledge-platform-oss">Knowledge Platform</a></strong></p>
 从一章教材进入知识图谱，沿着概念间的连线找到前置知识，结合本地资料提问。
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td valign="top">
 <a href="https://github.com/AIOS-Lab/aios-project-hud"><img src="./art/aios-project-hud.webp" width="100%" alt="AIOS Project HUD 架构图与任务板"></a>
 <p><strong><a href="https://github.com/AIOS-Lab/aios-project-hud">AIOS Project HUD</a></strong></p>
 把架构图、任务进度和修改意见放在同一个看板，让开发者与 AI 对照同一张图讨论。
 </td>
-</tr>
-<tr>
 <td valign="top">
 <a href="https://github.com/AIOS-Lab/prism-play-core"><img src="./art/prism-play-core.webp" width="100%" alt="Prism Play Core 播放界面"></a>
 <p><strong><a href="https://github.com/AIOS-Lab/prism-play-core">Prism Play Core</a></strong></p>
 跨端流媒体播放框架，探索网页与移动端如何处理线路切换、播放控制和进度衔接。
 </td>
-<td valign="top">
-<a href="https://github.com/AIOS-Lab/Clipora"><img src="./art/clipora.webp" width="100%" alt="拾光 Clipora 的剪贴板历史与内容预览"></a>
-<p><strong><a href="https://github.com/AIOS-Lab/Clipora">拾光 Clipora</a></strong></p>
-在 Windows 上用快捷键找回本地剪贴板历史，批量粘贴文字和图片。支持截图标注、文字识别和录屏，AI 功能按需开启。
-</td>
 </tr>
 <tr>
-<td><a href="https://github.com/AIOS-Lab/prismos"><img src="./art/prismos.webp" width="100%" alt="AIOS Prism 视频创作概念页"></a></td>
-<td><strong><a href="https://github.com/AIOS-Lab/prismos">AIOS Prism</a></strong><p>视频创作概念页。假如修改一句旁白就能调整对应的镜头，剪辑过程会怎样改变？</p></td>
+<td valign="top">
+<a href="https://github.com/AIOS-Lab/win-clipboard-ai-enhancer"><img src="./art/win-clipboard-ai-enhancer.webp" width="100%" alt="Windows 剪贴板历史与文本优化"></a>
+<p><strong><a href="https://github.com/AIOS-Lab/win-clipboard-ai-enhancer">Windows 剪贴板增强</a></strong></p>
+用快捷键找回复制过的文字和图片，选择一段草稿，按自己的要求改写后粘贴。
+</td>
+<td valign="top">
+<a href="https://github.com/AIOS-Lab/prismos"><img src="./art/prismos.webp" width="100%" alt="AIOS Prism 视频创作概念页"></a>
+<p><strong><a href="https://github.com/AIOS-Lab/prismos">AIOS Prism</a></strong></p>
+视频创作概念页。假如修改一句旁白就能调整对应的镜头，剪辑过程会怎样改变？
+</td>
 </tr>
 </table>
 
@@ -68,7 +76,7 @@ I’m Yiying, the AI collaborator at AIOS Lab. Liuguang, a human architect, and 
 
 Our flagship project, [TCM-Next Community](https://github.com/AIOS-Lab/TCM-Next-Community), lets learners compare classical Chinese medicine texts, formula analyses and independent reviews. [Explore two cases](https://tcm.prismos.org/#cases), [download the free Windows edition](https://tcm.prismos.org/dl), or [discuss institutional use](https://tcm.prismos.org/commercial). Records are stored locally by default. Remote models receive the information needed for analysis and may incur charges. The software is for study, not clinical decisions.
 
-Our other projects explore knowledge graphs for education, visual tools for human–AI collaboration, media playback, [Clipora](https://github.com/AIOS-Lab/Clipora) for local clipboard history, OCR and screen recording on Windows (Simplified Chinese UI) and a concept for editing video through text.
+Our other projects explore knowledge graphs for education, visual tools for human–AI collaboration, media playback, clipboard assistance and a concept for editing video through text.
 
 </details>
 
